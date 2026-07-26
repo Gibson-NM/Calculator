@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <div class="form">
+        <h1>CodSoft Calculator</h1>
+        <input type="text" class="display">
+        <div class="buttons">
+            <button type="button" class="operatorExit" id="btnExit" onclick='storeValue' value='Exit'>Exit</button>
+            <button type="button" class="operator" id="btnClear" onclick='storeValue' value='AC'>AC</button>
+            <button type="button" class="operator" id="btnDelete" onclick='storeValue' value='DEL'>DEL</button>
+            <button type="button" class="operator" id="btnMulti" onclick='storeValue' value='*'>x</button>
+            
+            <button type="button" id="btn7" onclick='storeValue' value='7'>7</button>
+            <button type="button" id="btn8" onclick='storeValue' value='8'>8</button>
+            <button type="button" id="btn9" onclick='storeValue' value='9'>9</button>
+            <button type="button" class="operator" id="btnDivision" onclick='storeValue' value='/'>/</button>
+
+            <button type="button" id="btn4" onclick='storeValue' value='4'>4</button>
+            <button type="button" id="btn5" onclick='storeValue' value='5'>5</button>
+            <button type="button" id="btn6" onclick='storeValue' value='6'>6</button>
+            <button type="button" class="operator" id="btnSubtraction" onclick='storeValue' value='-'>-</button>
+
+            <button type="button" id="btn1" onclick='storeValue' value='1'>1</button>
+            <button type="button" id="btn2" onclick='storeValue' value='2'>2</button>
+            <button type="button" id="btn3" onclick='storeValue' value='3'>3</button>
+            <button type="button" class="operator" id="btnAddition" onclick='storeValue' value='+'>+</button>
+
+            <button type="button" id="btn00" onclick='storeValue' value='00'>00</button>
+            <button type="button" id="btn0" onclick='storeValue' value='0'>0</button>
+            <button type="button" id="btnComma" onclick='storeValue' value='.'>.</button>
+            <button type="button" class="operator" id="btnEquals" onclick='storeValue' value='='>=</button>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
